@@ -20,11 +20,11 @@
   <a href="https://github.com/open-img-cloud/freebsd-15/issues">Report an issue</a>
 </p>
 
-FreeBSD 15 cloud image (qcow2) for **OpenStack** and **Proxmox**: FreeBSD ships no OpenStack
-image with cloud-init, so this one is built from the official release distribution sets on a
-ZFS root, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published. FreeBSD 14 lives in
+FreeBSD 15 cloud image (qcow2) for **OpenStack** and **Proxmox**: FreeBSD ships no OpenStack image
+with cloud-init, so this one is built from the official release distribution sets on a ZFS root,
+made ready for both clouds with the same rules as every [openimages.cloud](https://openimages.cloud)
+image, signed with Sigstore cosign and boot-tested on a real OpenStack before it becomes the
+`latest/` version. FreeBSD 14 lives in
 [open-img-cloud/freebsd-14](https://github.com/open-img-cloud/freebsd-14).
 
 ## At a glance
